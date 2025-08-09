@@ -1,0 +1,7 @@
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_i2c.h:644:22:LL_I2C_EnableClockStretching	16	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_i2c.h:724:22:LL_I2C_DisableGeneralCall	16	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_i2c.h:857:22:LL_I2C_DisableOwnAddress2	16	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_i2c.h:1839:22:LL_I2C_EnableAutoEndMode	16	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:202:22:LL_AHB1_GRP1_EnableClock	24	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:670:22:LL_APB1_GRP1_EnableClock	24	static
+../Core/Src/i2c.c:28:6:MX_I2C1_Init	72	static

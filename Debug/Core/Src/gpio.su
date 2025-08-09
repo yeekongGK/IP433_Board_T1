@@ -1,0 +1,6 @@
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:202:22:LL_AHB1_GRP1_EnableClock	24	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_system.h:539:22:LL_EXTI_EnableIT	16	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h:274:22:LL_GPIO_SetPinMode	24	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h:482:22:LL_GPIO_SetPinPull	24	static
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h:881:22:LL_GPIO_ResetOutputPin	16	static
+../Core/Src/gpio.c:41:6:MX_GPIO_Init	32	static

@@ -1,0 +1,17 @@
+Core/Src/system_stm32wl3x.o: ../Core/Src/system_stm32wl3x.c \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3x.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3xx.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/core_cm0plus.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_version.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_compiler.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_gcc.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/mpu_armv7.h \
+ C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/system_stm32wl3x.h
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3x.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3xx.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/core_cm0plus.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_version.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_compiler.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/cmsis_gcc.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Include/mpu_armv7.h:
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/CMSIS/Device/ST/STM32WL3X/Include/system_stm32wl3x.h:

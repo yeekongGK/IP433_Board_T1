@@ -91,12 +91,12 @@ void UART_PrintString(UART_Select_t uart, const char *str) {
 }
 
 // Simple delay function
-void DelayMs(uint32_t ms) {
-    uint32_t start = LL_GetTick();
-    while ((LL_GetTick() - start) < ms) {
-        __NOP();
-    }
-}
+//void DelayMs(uint32_t ms) {
+//    uint32_t start = LL_GetTick();
+//    while ((LL_GetTick() - start) < ms) {
+//        __NOP();
+//    }
+//}
 /* USER CODE END 0 */
 
 /**
@@ -162,7 +162,7 @@ int main(void)
     counter++;
     
     // Wait for 1 second
-    DelayMs(1000);
+    LL_mDelay(1000);
     
     /* USER CODE END WHILE */
 

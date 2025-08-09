@@ -1,0 +1,6 @@
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1420:22:LL_RCC_SetSPI3I2SClockSource	1
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:202:22:LL_AHB1_GRP1_EnableClock	1
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:670:22:LL_APB1_GRP1_EnableClock	1
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_spi.h:426:22:LL_SPI_SetStandard	1
+C:/Users/yeeko/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_spi.h:862:22:LL_SPI_EnableNSSPulseMgt	1
+../Core/Src/spi.c:28:6:MX_SPI3_Init	1
